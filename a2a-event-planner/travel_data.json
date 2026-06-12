@@ -1,0 +1,30 @@
+[
+ { 
+    "Austin": { 
+      "flights": {"from_NY": 280, "from_LA": 220, "from_Chicago": 190}, 
+      "avg_hotel_per_night": 150, 
+      "travel_time_hours": {"from_NY": 3.5, "from_LA": 3.0, "from_Chicago": 2.5}, 
+      "upcoming_events": [ 
+        {"name": "SXSW", "date": "March 7-15", "impact": "high prices, crowded"} 
+      ], 
+      "peak_season": false 
+    }, 
+    "Miami": { 
+      "flights": {"from_NY": 180, "from_LA": 350, "from_Chicago": 210}, 
+      "avg_hotel_per_night": 220, 
+      "travel_time_hours": {"from_NY": 3.0, "from_LA": 5.5, "from_Chicago": 3.0}, 
+      "upcoming_events": [ 
+        {"name": "Miami Music Week", "date": "March 17-22", "impact": "hotel surge pricing"} 
+      ], 
+      "peak_season": true 
+    },
+    "Denver": { 
+      "flights": {"from_NY": 170, "from_LA": 280, "from_Chicago": 200}, 
+      "avg_hotel_per_night": 200, 
+      "travel_time_hours": {"from_NY": 3.0, "from_LA": 5.5, "from_Chicago": 3.0}, 
+      "upcoming_events": [ 
+        {"name": "Denver Music Week", "date": "March 17-22", "impact": "hotel surge pricing"} 
+      ], 
+      "peak_season": true 
+    }  } 
+]
